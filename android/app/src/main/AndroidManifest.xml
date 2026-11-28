@@ -56,7 +56,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <!-- "Open with": local audio files only. No BROWSABLE, no http:
-                 Troona plays no streams and is offered for no web link. -->
+                 NYX WAVE plays no streams and is offered for no web link. -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
