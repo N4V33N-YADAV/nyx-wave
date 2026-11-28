@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Troona</string>
+	<string>NYX WAVE</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>troona</string>
+	<string>nyx_wave</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -50,6 +50,6 @@
 		<string>audio</string>
 	</array>
 	<key>NSAppleMusicUsageDescription</key>
-	<string>Troona needs access to your media library to discover and play local music.</string>
+	<string>NYX WAVE needs access to your media library to discover and play local music.</string>
 </dict>
 </plist>
