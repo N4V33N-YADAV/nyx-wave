@@ -16,7 +16,7 @@ val keystoreProperties = Properties().apply {
 val hasReleaseKey = keystoreProperties.containsKey("storeFile")
 
 android {
-    namespace = "com.donfreddy.troona"
+    namespace = "com.nyx.wave"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -30,7 +30,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.donfreddy.troona"
+        applicationId = "com.nyx.wave"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
@@ -56,14 +56,14 @@ android {
         // this block runs, so it does not inherit these and is set too.
         debug {
             applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Troona Dev")
+            resValue("string", "app_name", "NYX WAVE Dev")
         }
         getByName("profile") {
             applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Troona Dev")
+            resValue("string", "app_name", "NYX WAVE Dev")
         }
         release {
-            resValue("string", "app_name", "Troona")
+            resValue("string", "app_name", "NYX WAVE")
             // Without key.properties (CI, a fresh clone) the release build
             // falls back to the debug key so `flutter run --release` works.
             // Never upload such a build: Play rejects debug-signed bundles.
