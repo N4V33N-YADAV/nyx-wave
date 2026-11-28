@@ -1,12 +1,12 @@
-# Troona privacy policy
+# NYX WAVE privacy policy
 
 Last updated: November 23, 2026
 
-Troona plays the music stored on your phone. It has no account, no ads and no analytics.
+NYX WAVE plays the music stored on your phone. It has no account, no ads and no analytics.
 
 ## On this device
 
-Your library, likes, playlists and listening history are stored only on this phone. Troona reads your audio files and never your photos, videos or documents.
+Your library, likes, playlists and listening history are stored only on this phone. NYX WAVE reads your audio files and never your photos, videos or documents.
 
 ## Online extras (off by default)
 
@@ -24,7 +24,7 @@ When on, opening the lyrics of a song that has none stored sends its title, arti
 
 ## Update check (off by default)
 
-When on, Troona asks GitHub once a day for the number of its latest version. "Check for updates now" asks once, only when you tap it. GitHub sees your IP address, as with any web request; no data about you or your music is sent. Troona never downloads or installs an update itself: "View" opens the release page in your browser.
+When on, NYX WAVE asks GitHub once a day for the number of its latest version. "Check for updates now" asks once, only when you tap it. GitHub sees your IP address, as with any web request; no data about you or your music is sent. NYX WAVE never downloads or installs an update itself: "View" opens the release page in your browser.
 
 - GitHub privacy statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 
@@ -34,11 +34,11 @@ Errors are written to a log on this device. It can contain file names. Nothing i
 
 ## Backups
 
-A backup holds the parts you choose (playlists, likes, listening history, imported lyrics and the timing you set on lyrics, settings, equalizer), with the names and sizes of your music files, unencrypted. Troona writes it to the folder you picked for backups, or hands it to the app you choose when you share it. It goes nowhere else. Restoring reads only the backup you pick, and writes only the parts you keep.
+A backup holds the parts you choose (playlists, likes, listening history, imported lyrics and the timing you set on lyrics, settings, equalizer), with the names and sizes of your music files, unencrypted. NYX WAVE writes it to the folder you picked for backups, or hands it to the app you choose when you share it. It goes nowhere else. Restoring reads only the backup you pick, and writes only the parts you keep.
 
 ## Deleting your data
 
-Uninstalling Troona deletes everything it stored. Your music files, and backups in your backup folder or exported, are never touched.
+Uninstalling NYX WAVE deletes everything it stored. Your music files, and backups in your backup folder or exported, are never touched.
 
 ## Contact
 
