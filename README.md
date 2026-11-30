@@ -31,10 +31,10 @@
 <p align="center">
    <a href="https://github.com/N4V33N-YADAV/nyx-wave/releases/latest"><img src="assets/images/github-download.svg"  alt="Download NYX WAVE from GitHub Releases"></a>
   &nbsp; &nbsp;
-  <a href="https://github.com/N4V33N-YADAV/nyx-wave/releases"><img src="assets/images/openapk.svg" alt="Get NYX WAVE on OpenAPK"></a>
+  
 </p>
 
-NYX WAVE is distributed as APKs on [GitHub Releases](https://github.com/donfreddy/NYX WAVE-music/releases/latest). Most recent phones need `app-arm64-v8a-release.apk`; older 32-bit phones take `app-armeabi-v7a-release.apk`, and emulators `app-x86_64-release.apk`. Android 7.0 or later. It is not on Google Play or the App Store yet; you can also [build it from source](#getting-started).
+NYX WAVE is currently under development. APK releases will be published here after the Android build and device testing are complete. For now, you can [build it from source](#getting-started).
 
 ---
 
