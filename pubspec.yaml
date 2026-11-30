@@ -66,6 +66,7 @@ dev_dependencies:
   # --- CODE GENERATION ---
   injectable_generator: ^2.12.1
   build_runner: ^2.12.2
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   uses-material-design: true
@@ -73,3 +74,11 @@ flutter:
 
   assets:
     - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app-logo.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/app-logo.png"
+  remove_alpha_ios: true
