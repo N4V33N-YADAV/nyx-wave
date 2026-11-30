@@ -139,7 +139,7 @@ Status reflects what is actually implemented and tested today, not a wishlist. S
 - [ ] Localization beyond English and French
 - [ ] Lyrics read from the audio files' own tags
 
-Tracked in [Issues](https://github.com/donfreddy/NYX WAVE-music/issues); released changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
+Tracked in [Issues](https://github.com/N4V33N-YADAV/nyx-wave/issues); released changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Tech stack
 
@@ -179,8 +179,8 @@ The full breakdown (module-by-module layout, the design system's token hierarchy
 ### Installation
 
 ```bash
-git clone https://github.com/donfreddy/NYX WAVE-music.git
-cd NYX WAVE-music
+git clone https://github.com/N4V33N-YADAV/nyx-wave.git
+cd nyx-wave
 flutter pub get
 flutter run
 ```
