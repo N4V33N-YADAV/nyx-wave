@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/banner.png" alt="Troona, an offline-first music player for Android" width="100%" />
+  <img src="screenshots/banner.png" alt="NYX WAVE, an offline-first music player for Android" width="100%" />
 </p>
 
 <p align="center"><strong>A premium, offline-first music player for Android, with a glassmorphism interface inspired by iOS 17/18.</strong></p>
@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white">
   <img alt="Dart" src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white">
-  <img alt="CI" src="https://github.com/donfreddy/troona-music/actions/workflows/ci.yml/badge.svg">
+  <img alt="CI" src="https://github.com/N4V33N-YADAV/nyx-wave/actions/workflows/ci.yml/badge.svg">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-yellow.svg">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android-blue">
   <img alt="XERJ Corpus Hub contributor" src="https://hub.xerj.org/contributors/donfreddy/badge.svg" />
@@ -29,16 +29,18 @@
 ## Download
 
 <p align="center">
-   <a href="https://github.com/donfreddy/troona-music/releases/latest"><img src="assets/images/github-download.svg"  alt="Download Troona from GitHub Releases"></a>
+   <a href="https://github.com/N4V33N-YADAV/nyx-wave/releases/latest"><img src="assets/images/github-download.svg"  alt="Download NYX WAVE from GitHub Releases"></a>
   &nbsp; &nbsp;
-  <a href="https://www.openapk.net/troona/com.donfreddy.troona/"><img src="assets/images/openapk.svg" alt="Get Troona on OpenAPK"></a>
+  <a href="https://github.com/N4V33N-YADAV/nyx-wave/releases"><img src="assets/images/openapk.svg" alt="Get NYX WAVE on OpenAPK"></a>
 </p>
 
-Troona is distributed as APKs on [GitHub Releases](https://github.com/donfreddy/troona-music/releases/latest). Most recent phones need `app-arm64-v8a-release.apk`; older 32-bit phones take `app-armeabi-v7a-release.apk`, and emulators `app-x86_64-release.apk`. Android 7.0 or later. It is not on Google Play or the App Store yet; you can also [build it from source](#getting-started).
+NYX WAVE is distributed as APKs on [GitHub Releases](https://github.com/donfreddy/NYX WAVE-music/releases/latest). Most recent phones need `app-arm64-v8a-release.apk`; older 32-bit phones take `app-armeabi-v7a-release.apk`, and emulators `app-x86_64-release.apk`. Android 7.0 or later. It is not on Google Play or the App Store yet; you can also [build it from source](#getting-started).
 
 ---
 
-Troona plays the music already on your phone. No account, no streaming catalogue, no ads, no analytics. Every byte of your library, your plays and your playlists stays on the device; the four online lookups it can make (artist bios, artist photos, song lyrics, update check) are opt-in, off by default, and documented in plain English in the [privacy policy](docs/privacy-policy.md).
+> **Project origin:** NYX WAVE is a customized fork based on [Troona](https://github.com/donfreddy/troona-music). The upstream MIT license and original copyright notice are retained. NYX WAVE branding and project changes are maintained in this fork.
+
+NYX WAVE plays the music already on your phone. No account, no streaming catalogue, no ads, no analytics. Every byte of your library, your plays and your playlists stays on the device; the four online lookups it can make (artist bios, artist photos, song lyrics, update check) are opt-in, off by default, and documented in plain English in the [privacy policy](docs/privacy-policy.md).
 
 It is also an engineering showcase: a Clean Architecture Flutter codebase with a Flutter-free domain layer, an audio engine fully isolated behind a port/adapter boundary, and a disciplined glassmorphism design system built for real device performance, not just a demo reel.
 
@@ -79,7 +81,7 @@ Status reflects what is actually implemented and tested today, not a wishlist. S
 - Swipe a song to play it next or add it to the queue; swipe the mini player to change song, hold it to like
 - Queue sheet: history, now playing and up next in one list, tap to jump, drag to reorder, swipe to remove with a 4 s undo
 - Likes, persisted across sessions as a real playlist
-- Open with (Android): an audio file touched in another app plays in Troona as the song of your library, found by its MediaStore id or its file name and size
+- Open with (Android): an audio file touched in another app plays in NYX WAVE as the song of your library, found by its MediaStore id or its file name and size
 - Synced lyrics in Now Playing: the line sung lit and followed, a tap on a line seeks there, a per-song timing correction, plain lyrics when that is all there is, the screen kept on while they play (or not, your choice). Import a `.lrc` file, or turn on the lyrics search (below)
 
 ### 📚 Library
@@ -87,7 +89,7 @@ Status reflects what is actually implemented and tested today, not a wishlist. S
 - Isar-backed index (Rust core); rescans touch only what changed, with a live progress toast
 - Keep folders out of the library (voice notes, podcasts) and choose the shortest song kept (10 s to 2 min); songs left out come back with their likes, plays and playlists when you let them in again
 - Tracks, albums and artists, each with a dedicated detail page
-- Correct a song's title, artist, album, year or cover, or an album's name, year and cover, from their menus: kept in Troona, never written to your files, applied on every scan so artists and albums regroup as if the tags had always been right
+- Correct a song's title, artist, album, year or cover, or an album's name, year and cover, from their menus: kept in NYX WAVE, never written to your files, applied on every scan so artists and albums regroup as if the tags had always been right
 - Playlists: create, rename, delete, reorder, add/remove tracks
 - Pick several songs at once with a long press, in any list: play, shuffle, queue them or add them to a playlist, in the list's order
 - Smart playlists: rules on plays, last played, date added, likes, artist, album, genre, year, duration and lossless files, with templates, a sort and a limit; worked out again on each open, savable as a regular playlist
@@ -105,7 +107,7 @@ Status reflects what is actually implemented and tested today, not a wishlist. S
 - Artist and album photos via Deezer
 - Song lyrics via LRCLIB (synced), then lyrics.ovh (plain), asked only when you open a song's lyrics
 - Each source has its own switch; turning photos off deletes what was downloaded; "Clear online info" wipes both caches
-- Update check: asks GitHub once a day for the latest release and shows a card on Home; "Check for updates now" works with the switch off. Troona never downloads or installs anything: "View" opens the release page
+- Update check: asks GitHub once a day for the latest release and shows a card on Home; "Check for updates now" works with the switch off. NYX WAVE never downloads or installs anything: "View" opens the release page
 
 ### 🎨 Design
 - Glassmorphism UI: real-time blur, translucent textures, gradients sampled from the current artwork
@@ -137,7 +139,7 @@ Status reflects what is actually implemented and tested today, not a wishlist. S
 - [ ] Localization beyond English and French
 - [ ] Lyrics read from the audio files' own tags
 
-Tracked in [Issues](https://github.com/donfreddy/troona-music/issues); released changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
+Tracked in [Issues](https://github.com/donfreddy/NYX WAVE-music/issues); released changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Tech stack
 
@@ -177,8 +179,8 @@ The full breakdown (module-by-module layout, the design system's token hierarchy
 ### Installation
 
 ```bash
-git clone https://github.com/donfreddy/troona-music.git
-cd troona-music
+git clone https://github.com/donfreddy/NYX WAVE-music.git
+cd NYX WAVE-music
 flutter pub get
 flutter run
 ```
@@ -205,7 +207,7 @@ flutter run
 
 ```xml
 <key>NSAppleMusicUsageDescription</key>
-<string>Troona accesses your music library to play local files.</string>
+<string>NYX WAVE accesses your music library to play local files.</string>
 <key>UIBackgroundModes</key>
 <array>
   <string>audio</string>
@@ -229,11 +231,11 @@ Contributions are welcome: bug reports, fixes, translations and well-scoped feat
 
 ## Design credit
 
-Troona's glassmorphism direction started from a concept by **[Shimon Bar Yacov](https://www.behance.net/shimon-bar-yacov)**, Product Design Director at [AmazingUI](https://amazingui.com), published on [Behance](https://www.behance.net/gallery/233232089/Music-App-Modern-Music-Player-by-AmazingUI). Only a handful of screens were ever published there, as a concept, not a shipped product. Everything behind them, including every screen beyond the first few, the architecture, the audio engine and the entire codebase, is original work built from scratch for this repository.
+NYX WAVE's glassmorphism direction started from a concept by **[Shimon Bar Yacov](https://www.behance.net/shimon-bar-yacov)**, Product Design Director at [AmazingUI](https://amazingui.com), published on [Behance](https://www.behance.net/gallery/233232089/Music-App-Modern-Music-Player-by-AmazingUI). Only a handful of screens were ever published there, as a concept, not a shipped product. Everything behind them, including every screen beyond the first few, the architecture, the audio engine and the entire codebase, is original work built from scratch for this repository.
 
 ## Privacy
 
-Troona has no account, no ads and no analytics. Your library, likes, playlists and listening history never leave the device. The four online lookups it can make (artist bios via Last.fm, artist/album photos via Deezer, song lyrics via LRCLIB then lyrics.ovh, the latest release number via GitHub) are opt-in and independently toggled. Bios send only artist and album names. Photos send those names plus up to three titles of each artist's most played songs, so the photo found is of that artist and not a namesake. Lyrics send a song's title, artist, album and length, only when you open the lyrics of a song that has none stored. The update check sends nothing about you or your music. Full detail in **[`docs/privacy-policy.md`](docs/privacy-policy.md)**.
+NYX WAVE has no account, no ads and no analytics. Your library, likes, playlists and listening history never leave the device. The four online lookups it can make (artist bios via Last.fm, artist/album photos via Deezer, song lyrics via LRCLIB then lyrics.ovh, the latest release number via GitHub) are opt-in and independently toggled. Bios send only artist and album names. Photos send those names plus up to three titles of each artist's most played songs, so the photo found is of that artist and not a namesake. Lyrics send a song's title, artist, album and length, only when you open the lyrics of a song that has none stored. The update check sends nothing about you or your music. Full detail in **[`docs/privacy-policy.md`](docs/privacy-policy.md)**.
 
 ## License
 
