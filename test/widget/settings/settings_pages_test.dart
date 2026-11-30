@@ -998,7 +998,7 @@ void main() {
     expect(equalizer.state.settings.enabled, isFalse);
   });
 
-  testWidgets('checking now says when Troona is up to date', (tester) async {
+  testWidgets('checking now says when NYX WAVE is up to date', (tester) async {
     updates.latest = release('1.0.0');
     await pump(tester, const AboutPage());
 
@@ -1006,7 +1006,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(updates.fetches, 1);
-    expect(find.text('Troona is up to date'), findsOneWidget);
+    expect(find.text('NYX WAVE is up to date'), findsOneWidget);
     await tester.pumpAndSettle(const Duration(seconds: 5));
   });
 
